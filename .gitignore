@@ -1,2 +1,18 @@
-code*/
-cron_log.txt
+# CMake build directory
+build/
+cmake-build-*/
+
+# Compiled files
+*.o
+*.a
+*.so
+*.exe
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+
